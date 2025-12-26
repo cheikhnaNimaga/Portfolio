@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Link Bootstrap  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Link CSS  -->
+    <link rel="stylesheet" href="style/style.css">
+    <!-- Icônes Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <title>Mon Portfolio</title>
+
+    
+</head>
+<body class="body">
+
+    <!--  Header  -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand" href="#accueil">
+                    <img src="image/logo.png" width="100" alt="logo du site">
+                </a>
+                <!-- Bouton mode sombre -->
+
+                <!-- Bouton hamburger pour mobile -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menu -->
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item align-self-center"><a class="nav-link" href="#accueil">Accueil</a></li>
+                        <li class="nav-item align-self-center"><a class="nav-link" href="#projets">Projets</a></li>
+                        <li class="nav-item align-self-center"><a class="nav-link" href="#competences">Compétences</a></li>
+                        <li class="nav-item align-self-center"><a class="nav-link" href="#apropos">À propos</a></li>
+                        <li class="nav-item align-self-center"><a class="nav-link" href="#contact">Contact</a></li>
+                        <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                            <button id="darkMode" class="btn btn-outline-dark">
+                                🌙 Mode sombre <!-- Bouton mode sombre -->
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+                
+            </div>
+        </nav>
+    </header>
+
+    <!--  Section Accueil  -->
+    <section id="accueil" class="py-5 text-center bg-light">
+        <div class="container">
+            <img src="image/IMG_3849.jpg" class="rounded-circle top-right-img" alt="Photo de profil">
+            <h1>Bienvenue</h1>
+            <h3 class="mt-3">
+                <span id="iam"></span> 
+                <span id="name">Cheikhna NIMAGA</span>
+            </h3>
+
+            <p>étudiant en informatique passionné par le développement et la création de solutions innovantes.  
+                Vous trouverez ici mes projets académiques et personnels, mes compétences, ainsi que mon CV.  
+                Explorez mes réalisations et découvrez mon univers !
+            </p>
+            <a class="btn btn-primary" href="image/Cv_cheikhna_NIMAGA.pdf" download target="_blank">Télécharger mon CV</a>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projets" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Mes Projets</h2>
+
+            <div class="row">
+
+                <!-- Projet 1 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="image/calltoubib.png" class="card-img-top" alt="Projet 1">
+
+                        <div class="card-body">
+                            <h5 class="card-title">CallToubib</h5>
+                            <p class="card-text">CallToubib, une plateforme de prise de rdv médical qui vous facilite vos interactions avec vos futurs medecins.</p>
+
+                            <!-- Bouton qui ouvre un voir plus -->
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalProjet1">
+                                Voir plus
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 2 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="image/jeu_de_lavie.png" class="card-img-top" alt="Projet 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Jeu De La Vie</h5>
+                            <p class="card-text">C'est un projet académique qui consiste à implémenter en Python le Jeu de la Vie, où une grille de cellules évolue selon des règles.</p>
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalProjet2">
+                                Voir plus
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 3 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="image/logomonbac.jpg" class="card-img-top" alt="Projet 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Mon Bac</h5>
+                            <p class="card-text">C'est un projet académique qui consiste à mettre en place un jeu BAC où on te donne une lettre et tu dois deviner le mot.</p>
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalProjet3">
+                                Voir plus
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--  Voir Plus Projet 1  -->
+    <div class="modal fade" id="modalProjet1" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">CallToubib - Détails</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <p><strong>Langages :</strong> HTML, CSS, JavaScript, Php</p>
+                    <p><strong>Date :</strong> 2023-24</p>
+                    <a href="https://github.com/cheikhnaNimaga/calltoubib" target="_blank">Lien GitHub </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!--  Voir Plus Projet 2  -->
+    <div class="modal fade" id="modalProjet2" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Jeu De Da Vie - Détails</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <p><strong>Langages :</strong> Python</p>
+                    <p><strong>Date :</strong> 2024-25</p>
+                    <a href="https://github.com/are-dynamic-2025-g4/Jeu-de-la-vie" target="_blank">Lien GitHub</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!--  Voir Plus Projet 3  -->
+    <div class="modal fade" id="modalProjet3" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Mon Bac - Détails</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <p><strong>Langages :</strong> HTML, CSS, JavaScript, Php</p>
+                    <p><strong>Date :</strong> 2023-24</p>
+                    <a href="https://github.com/cheikhnaNimaga/monBac" target="_blank">Lien GitHub</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Mes Compétences</h2>
+
+            <div class="row">
+
+                <!-- HTML -->
+                <div class="col-md-6 mb-4">
+                    <h5>HTML</h5>
+                    <div class="progress">
+                        <div class="progress-bar bg-primary" data-value="85">85%</div>
+                    </div>
+                </div>
+
+                <!-- CSS -->
+                <div class="col-md-6 mb-4 ">
+                    <h5>CSS</h5>
+                    <div class="progress">
+                        <div class="progress-bar bg-primary" data-value="50">50%</div>
+                    </div>
+                </div>
+
+                <!-- Bootstrap -->
+                <div class="col-md-6 mb-4">
+                    <h5>Bootstrap</h5>
+                    <div class="progress">
+                        <div class="progress-bar bg-primary" data-value="70">70%</div>
+                    </div>
+                </div>
+
+                <!-- JavaScript -->
+                <div class="col-md-6 mb-4">
+                    <h5>JavaScript</h5>
+                    <div class="progress">
+                        <div class="progress-bar bg-primary" data-value="50">50%</div>
+                    </div>
+                </div>
+
+                <!-- C -->
+                <div class="col-md-6 mb-4">
+                    <h5>C</h5>
+                    <div class="progress">
+                        <div class="progress-bar bg-primary" data-value="60">60%</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SECTION À PROPOS -->
+    <section id="apropos" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">À propos de moi</h2>
+
+            <div class="row align-items-center">
+
+                <!-- Photo à gauche -->
+                <div class="col-md-4 text-center mb-4">
+                    <img src="image/IMG_3849.jpg" 
+                        alt="Photo de profil"
+                        class="img-fluid rounded-circle shadow">
+                </div>
+
+                <!-- Texte à droite -->
+                <div class="col-md-8">
+                    
+                     <p>
+                        Étudiant en L2 informatique passionné par le développement web.  
+                        J'ai commencé HTML, CSS et Bootstrap en septembre, et je découvre JavaScript depuis peu.
+                    </p>
+
+                    <p>
+                        J'ai déjà réalisé pas mal de projets qui m'ont permis de mettre en pratique mes compétences techniques et ma créativité.
+                    </p>
+
+                    <h5 class="mt-3">Informations supplémentaires</h5>
+                    <ul>
+                        <li><strong>Formation :</strong> Licence 2 Informatique(DANT)</li>
+                        <li><strong>Centres d'intérêt :</strong> Programmation, football, jeux vidéo, voyage.</li>
+                        <!-- <li><strong>Objectif :</strong> Devenir développeur web</li> -->
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION CONTACT -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Me Contacter</h2>
+
+            <div class="row justify-content-center">
+                 <div class="py-3 "> 
+
+                    <form id="contactForm">
+                        <div class="row mb-3">
+                            <!-- Nom -->
+                            <div class="col-6">
+                                <label class="form-label">Nom</label>
+                                <input type="text" id="nom" class="form-control">
+                                <small class="text-danger d-none" id="nomErreur">
+                                    Veuillez entrer votre nom.
+                                </small>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="col-6">
+                                <label class="form-label">Email</label>
+                                <input type="email" id="email" class="form-control">
+                                <small class="text-danger d-none" id="emailErreur">
+                                    Veuillez entrer un email valide.
+                                </small>
+                            </div>
+                        </div>
+
+                        <!-- Message -->
+                        <div class="mb-3">
+                            <label class="form-label">Message</label>
+                            <textarea id="message" class="form-control" rows="4"></textarea>
+                            <small class="text-danger d-none" id="messageErreur">
+                                Veuillez entrer un message.
+                            </small>
+                        </div>
+
+                        <!-- Confirmation -->
+                        <div class="alert alert-success d-none" id="successMsg">
+                            Message envoyé avec succès !
+                        </div>
+
+                        <button type="submit" id="btn" class="btn btn-primary w-100">
+                            Envoyer
+                        </button>
+
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+    
+
+
+    <!-- FOOTER -->
+    <footer class="footer text-center py-4">
+        <div class="container">
+
+            <!-- Réseaux sociaux -->
+            <div class="mb-3">
+                <a href="https://github.com/dashboard" target="_blank" class="footer-icon mx-2">
+                    <i class="bi bi-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/cheikhna-nimaga-909a76302/" target="_blank" class="footer-icon mx-2">
+                    <i class="bi bi-linkedin"></i>
+                </a>
+
+                <a href="mailto:cheikhnanimagasow@gmail.com" target="_blank" class="footer-icon mx-2">
+                    <i class="bi bi-envelope"></i>
+                </a>
+            </div>
+
+            <!-- Texte footer-->
+            <p class="m-0">
+                © 2025 - Cheikhna NIMAGA | Portfolio Web
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!--  JavaScript  -->
+    <script src="script/main.js"></script>
+
+</body>
+</html>

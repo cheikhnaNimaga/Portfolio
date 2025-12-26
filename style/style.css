@@ -1,0 +1,280 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+#accueil img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* Petit effet au survol des liens */
+.nav-link:hover {
+    color: white;
+    background-color: #0d6efd;
+}
+
+
+.card img {
+    height: 190px;
+    
+}
+
+#projets h2 {
+    font-weight: bold;
+}
+
+
+.progress-bar {
+    width: 0%;
+    transition: width 2s ease;    
+}
+
+
+h3 {
+    font-family: system-ui, sans-serif;
+}
+
+
+#iam, #name{
+    display: inline-block;
+    vertical-align: middle;
+
+}
+
+#apropos img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+}
+
+#apropos p {
+    line-height: 1.6;
+}
+
+
+#contact {
+    background: #f8f9fa;               
+}
+
+/* Titre */
+#contact h2 {
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+/* Conteneur du formulaire */
+#contact form {
+    background: white;                 
+    padding: 25px;                     
+    border-radius: 10px;               
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);  
+    transition: transform 0.3s ease;
+}
+
+#contact form:hover {
+    transform: translateY(-3px);       /* Petit effet élégant */
+}
+
+/* Style des labels */
+#contact .form-label {
+    font-weight: 600;
+}
+
+/* Champs du formulaire */
+#contact .form-control {
+    border-radius: 8px;                
+    padding: 10px 12px;
+    border: 1px solid #ced4da;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Effet focus (quand on clique dans un champ) */
+#contact .form-control:focus {
+    border-color: #0d6efd;             
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.4);
+}
+
+/* Message d'erreur */
+#contact small.text-danger {
+    font-size: 0.85rem;
+}
+
+/* Bouton d'envoi */
+#contact button {
+    padding: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+/* Message de succès */
+#successMsg {
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* Footer */
+.footer {
+    background: #111;
+    color: white;
+}
+
+/* Icônes réseaux sociaux */
+.footer-icon {
+    font-size: 28px;  
+    color: white;
+    box-shadow: none;
+    
+}
+
+
+/* Texte du footer */
+.footer p {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* Mode sombre */
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+/* Header en mode sombre */
+body.dark-mode .navbar {
+    background-color: #1e1e1e !important;
+    border-bottom: 1px solid #333;
+}
+
+body.dark-mode .navbar-brand img {
+    filter: invert(1) brightness(2);
+}
+
+body.dark-mode .nav-link {
+    color: #e0e0e0 !important;
+}
+
+body.dark-mode .nav-link:hover {
+    color: #fff !important;
+    background-color: #4458dc;
+}
+
+/* Bouton mode sombre */
+body.dark-mode #darkMode {
+    background-color: #333;
+    color: #e0e0e0;
+    border-color: #555;
+}
+
+body.dark-mode #darkMode:hover {
+    background-color: #444;
+    color: #fff;
+}
+
+/* Sections en mode sombre */
+body.dark-mode .bg-light {
+    background-color: #1e1e1e !important;
+}
+
+body.dark-mode section {
+    background-color: #1e1e1e;
+}
+
+/* Cartes en mode sombre */
+body.dark-mode .card {
+    background-color: #2d2d2d;
+    color: #e0e0e0;
+    border: 1px solid #444;
+}
+
+body.dark-mode .card-title {
+    color: #fff;
+}
+
+/* Modal en mode sombre */
+body.dark-mode .modal-content {
+    background-color: #2d2d2d;
+    color: #e0e0e0;
+}
+
+body.dark-mode .modal-header {
+    border-bottom: 1px solid #444;
+}
+
+body.dark-mode .modal-footer {
+    border-top: 1px solid #444;
+}
+
+body.dark-mode .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+/* Formulaire en mode sombre */
+body.dark-mode #contact form {
+    background-color: #2d2d2d;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+body.dark-mode .form-control {
+    background-color: #333;
+    color: #e0e0e0;
+    border-color: #555;
+}
+
+body.dark-mode .form-control:focus {
+    background-color: #333;
+    color: #e0e0e0;
+    border-color: #0d6efd;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.4);
+}
+
+body.dark-mode .form-label {
+    color: #e0e0e0;
+}
+
+/* Footer en mode sombre */
+body.dark-mode .footer {
+    background-color: #333;
+    color: #e0e0e0;
+}
+
+body.dark-mode .footer-icon {
+    color: #e0e0e0;
+}
+
+/* Progrès bars en mode sombre */
+body.dark-mode .progress {
+    background-color: #333;
+}
+
+body.dark-mode .progress-bar {
+    background-color: #0d6efd;
+}
+
+/* Boutons en mode sombre */
+body.dark-mode .btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+body.dark-mode .btn-primary:hover {
+    background-color: #0b5ed7;
+    border-color: #0b5ed7;
+}
+
+body.dark-mode .btn-outline-dark {
+    color: #e0e0e0;
+    border-color: #666;
+}
+
+body.dark-mode .btn-outline-dark:hover {
+    background-color: #666;
+    color: #fff;
+}
+
+
+
+
+
+
